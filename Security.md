@@ -1,4 +1,4 @@
-app.config.ts
+app.config.ts contains the api url and other environment variables that are added to .gitignore (https://docs.expo.io/workflow/configuration/#app-config)
 
 environment.tsx
 
