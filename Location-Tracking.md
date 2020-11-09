@@ -1,0 +1,1 @@
+How does location tracking work in this app?
