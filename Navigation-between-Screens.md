@@ -1,6 +1,6 @@
 This app uses [react-navigation](https://reactnavigation.org/) for navigating between screens. The navigation folder holds all files associated with navigating:
 
-**RootNavigation** handles creating a ref to the navigators, so that navigation may be handled anywhere in the app. Including Redux action creators. [Learn more](https://reactnavigation.org/docs/navigating-without-navigation-prop/)
+The **NavigationContainer** wraps the app's navigation in App.jsx. The navigationRef is also initiated here, creating a ref to the navigators, so that navigation may be handled anywhere in the app. Including Redux action creators. [Learn more](https://reactnavigation.org/docs/navigating-without-navigation-prop/)
 
 **AuthNavigator** handles login. It handles auto-login if there is a valid token stored. It then conditionally renders either the login screen or the drawer navigator if there is a logged in user. Learn more about [authentication flows](https://docs.expo.io/versions/latest/sdk/splash-screen/)
 
