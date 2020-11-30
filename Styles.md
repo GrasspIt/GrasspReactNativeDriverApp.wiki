@@ -6,4 +6,4 @@ React Navigation has its own theming, which is passed at the entry point in App.
 
 The [deepmerge](https://www.npmjs.com/package/deepmerge) package is used to combine the two default themes.
 
-Read more about how react-native-paper works with react navigation [here].(https://callstack.github.io/react-native-paper/theming-with-react-navigation.html)
+Read more about how react-native-paper works with react navigation [here](https://callstack.github.io/react-native-paper/theming-with-react-navigation.html).
