@@ -1,6 +1,6 @@
 [Background location tracking](https://docs.expo.io/versions/latest/sdk/location/#background-location-methods) is handled on the DashboardScreen.
 
-If permissions are granted by the user and the driver is on-call, then updates are sent every 300 meters or every 60 seconds.
+If permissions are granted by the user and the driver is logged in and on-call, then updates are sent every 1200 meters.
 
 Location tracking continues as long as the driver is on-call.
 
