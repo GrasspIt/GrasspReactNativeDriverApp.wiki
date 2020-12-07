@@ -1,4 +1,4 @@
-This app uses [react-navigation](https://reactnavigation.org/) for navigating between screens. The navigation folder holds all files associated with navigating:
+This app uses [react-navigation](https://reactnavigation.org/) to navigate between screens. The navigation folder holds all files associated with navigating:
 
 The **NavigationContainer** is located in App.jsx and wraps the app's navigation. The [navigationRef](https://reactnavigation.org/docs/navigating-without-navigation-prop/) is also initiated here, creating a ref to the navigators, so that navigation may be handled anywhere in the app. Including Redux action creators.
 
