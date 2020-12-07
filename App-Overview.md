@@ -1,4 +1,4 @@
-# Grassp Driver App
+## Grassp Driver App
 
 The Grassp Driver App is a cross-platform mobile application for dispensary delivery drivers in partnership with Grassp Health.
 
@@ -11,7 +11,9 @@ With the features on this app, a driver may:
 - create customer notes
 - receive push notifications for new orders
 - allow background location tracking
-- create a new route and progress legs of a route
-- open a customer address and get directions through a map app
+- create a new route
+- progress to the next leg of the route
+- remove an order from the route
+- open a customer address in Apple or Google maps
 - contact a customer through phone or text
 - copy and paste customer id
