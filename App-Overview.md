@@ -14,6 +14,6 @@ With the features on this app, a driver may:
 - create a new route
 - progress to the next leg of the route
 - remove an order from the route
-- open a customer address in Apple or Google maps
+- open a customer's address in Apple or Google maps
 - contact a customer through phone or text
-- copy and paste customer id
+- copy and paste a customer's medical id
