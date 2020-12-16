@@ -1,0 +1,1 @@
+How to set up the correct packages for development, open Expo and React Native Debugger, and run and test the app on simulators/emulators or on devices.
