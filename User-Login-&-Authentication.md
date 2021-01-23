@@ -8,3 +8,8 @@ If there is a valid access token, the user is automatically logged in and taken 
 
 ### Login Screen
 
+The user must enter something in the email and password fields. Otherwise the form will not submit and a red error text will appear asking them to provide their email and/or password.
+
+If the user submits the form with an email and password, a request to login will be sent to the api. If the login fails, the user will see the error message 'Invalid email or password.' If it succeeds, the user's info will be fetched from the api.
+
+In the `AuthNavigator`, if the logged in user has no DSPR drivers associated with their account, they will be logged out and notified that they must be a driver to use this app.
