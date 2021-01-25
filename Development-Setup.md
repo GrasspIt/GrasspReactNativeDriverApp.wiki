@@ -24,4 +24,4 @@ Once the app is running, you can open the developer tools menu by shaking your m
 
 If you have no other debugger running, the default React Native Debugger will open in a new browser window. Open the console to see logs and network calls as you would in a web app.
 
-If you want a debugger using Redux Dev Tools, install and open **React Native Debugger** following these [instructions](https://docs.expo.io/workflow/debugging/#react-native-debugger). Be sure to right-click in the debugger and select 'enable network inspect' if you wish to view network calls.
+If you want a debugger using Redux Dev Tools, install and open **React Native Debugger** following these [instructions](https://docs.expo.io/workflow/debugging/#react-native-debugger). Be sure to right-click in the debugger and select _enable network inspect_ if you wish to view network calls.
