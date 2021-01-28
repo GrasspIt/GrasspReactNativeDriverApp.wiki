@@ -11,3 +11,5 @@ The **NavigationContainer** is located in App.jsx and wraps the app's navigation
 **OrderListNavigator** is a stack navigator containing the **OrderListScreen**, from which the user may navigate to the **OrderDetails** screen, and from there to the **ManageNotesScreen**.
 
 **RoutingNavigator** is a stack navigator containing the **RoutingScreen**, from which the user may navigate to the **OrderDetails** screen, and from there to the **ManageNotesScreen**.
+
+Each screen in the **Screens** folder acts as a parent component or container. Each screen connects to the Redux store, handles logic, and passes props to its child components in the **Components** folder.
