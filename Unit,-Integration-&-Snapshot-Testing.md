@@ -18,4 +18,6 @@ This app uses Jest with React Native Testing Library for unit and integration te
 
 In the root folder, there is a `jest` folder with a `setup` file. This file contains the necessary configuration for [React Navigation](https://reactnavigation.org/docs/testing/).
 
-`package.json` contains additional jest configuration including `transformIgnorePatterns`
+This folder also contains a `renderWithRedux` file, which is a custom render function used to test components which are connected to the Redux store.
+
+`package.json` contains additional jest configuration including `transformIgnorePatterns`.
