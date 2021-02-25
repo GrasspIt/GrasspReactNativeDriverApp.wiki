@@ -1,4 +1,4 @@
-This app uses [react-navigation](https://reactnavigation.org/) to navigate between screens. The navigation folder holds all files associated with navigating:
+This app uses [react-navigation](https://reactnavigation.org/) to navigate between screens. The `navigation` folder holds all files associated with navigating:
 
 The **NavigationContainer** is located in App.jsx and wraps the app's navigation. The [navigationRef](https://reactnavigation.org/docs/navigating-without-navigation-prop/) is also initiated here, creating a ref to the navigators, so that navigation may be handled anywhere in the app. Including Redux action creators.
 
@@ -12,4 +12,4 @@ The **NavigationContainer** is located in App.jsx and wraps the app's navigation
 
 **RoutingNavigator** is a stack navigator containing the **RoutingScreen**, from which the user may navigate to the **OrderDetails** screen, and from there to the **ManageNotesScreen**.
 
-Each screen in the **Screens** folder acts as a parent component or container. Each screen connects to the Redux store, handles logic, and passes props to its child components in the **Components** folder.
+Each screen in the `screens` folder acts as a parent component or container. Each screen connects to the Redux store, handles logic, and passes props to its child components in the `components` folder.
