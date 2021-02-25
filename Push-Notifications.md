@@ -4,5 +4,5 @@ If the driver grants permissions to send push notifications, Expo generates a [p
 
 The driver will receive a push notification for each new order.
 
-If the the driver presses the notification, a [notificationListener](https://docs.expo.io/versions/latest/sdk/notifications/#listening-to-notification-events) is triggered and navigates to the OrderListScreen to view all current orders.
+If the the driver presses the notification, a [notificationListener](https://docs.expo.io/versions/latest/sdk/notifications/#listening-to-notification-events) is triggered and navigates to the **OrderListScreen** to view all current orders.
 
