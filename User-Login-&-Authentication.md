@@ -1,6 +1,6 @@
 User authentication for this app begins in the `navigation` folder with `AuthNavigator`. This determines whether to show the **DashboardScreen** or the **LoginScreen** when the app is opened.
 
-### Auto Login
+## Auto Login
 
 As soon as the user opens the app, `preloadAccessTokenFromLocalStorage` is called to see if there is a valid access token stored on the device in [SecureStore](https://docs.expo.io/versions/latest/sdk/securestore/).
 
