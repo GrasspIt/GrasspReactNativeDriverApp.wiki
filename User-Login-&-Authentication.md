@@ -22,7 +22,7 @@ If it succeeds, the user's info will be fetched from the api via `getLoggedInUse
 
 If the logged in user has _no_ DSPR drivers associated with their account, they will be logged out, returned to the **LoginScreen**, and receive an alert that they must be a DSPR driver to use the app.
 
-If the user has _one_ DSPR driver associated with their account, that driver's id will be set as the `dsprDriverId` in state. They will be then be brought to the DashboardScreen in the DrawerNavigator.
+If the user has _one_ DSPR driver associated with their account, that driver's id will be set as the `dsprDriverId` in state. They will be then be brought to the **DashboardScreen** in the **DrawerNavigator**.
 
 If the user has _multiple_ drivers associated with their account, they will be taken to the **DSPRScreen** where they will see a list of the DSPs associated with each of the drivers on their account. Once they select a DSP from the list, that driver's id will be set in state and they will be taken to the **DashboardScreen** for that driver.
 
