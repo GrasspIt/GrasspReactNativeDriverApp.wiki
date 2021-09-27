@@ -14,13 +14,25 @@ Use of the Google Maps API key is restricted to the Grassp App identifier as add
 
 App [builds](https://docs.expo.io/distribution/building-standalone-apps/) are managed through Expo for both Android and iOS.
 
-To do a production build for Android, run `expo build:android --release-channel prod` and follow the prompts. When the build is complete, download the APK file.
+To do a production build for Android, run `expo build:android --release-channel prod`* and follow the prompts.
 
-For iOS, run `expo build:ios --release-channel prod` and follow the prompts using the AppleID login information. When the build is complete, download the IPA file.
+- For a standard build to upload to AppHost, choose the `APK build` option when prompted. This will produce an IPA file. 
 
-To use the staging API instead, replace `prod` with `staging` in the above commands.
+When the build is complete, download the APK file [Expo](https://expo.dev/accounts/grassphealth).
 
-A new build is required with any of the following changes in the app.json file:
+For iOS, run `expo build:ios --release-channel prod`* and follow the prompts using the AppleID login information. 
+
+  - For a standard build to upload to AppHost, choose the `Archive` option when prompted. This will produce an IPA file.
+
+When the build is complete, download the IPA file from [Expo](https://expo.dev/accounts/grassphealth).
+
+## Notes
+
+*To use the staging API instead, replace `prod` with `staging` in the above commands.
+
+- Before beginning a build, you can [check build wait times](https://expo.dev/turtle-status) for each platform.
+
+#### A new build is required with any of the following changes in the app.json file:
 
 * Increment the Expo SDK Version
 * Change anything under the `ios`, `android`, or `notification` keys
