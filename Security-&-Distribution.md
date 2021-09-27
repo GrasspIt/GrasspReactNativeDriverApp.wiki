@@ -14,6 +14,8 @@ Use of the Google Maps API key is restricted to the Grassp App identifier as add
 
 App [builds](https://docs.expo.io/distribution/building-standalone-apps/) are managed through Expo for both Android and iOS.
 
+Before building the app, update `version` and `versionCode` properties in app.json.
+
 To do a production build for Android, run `expo build:android --release-channel prod`* and follow the prompts.
 
 - For a standard build to upload to AppHost, choose the `APK build` option when prompted. This will produce an IPA file. 
