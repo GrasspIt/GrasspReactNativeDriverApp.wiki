@@ -18,13 +18,13 @@ To do a production build for Android, run `expo build:android --release-channel 
 
 - For a standard build to upload to AppHost, choose the `APK build` option when prompted. This will produce an IPA file. 
 
-When the build is complete, download the APK file [Expo](https://expo.dev/accounts/grassphealth).
+When the build is complete, download the APK file from [Expo](https://expo.dev/accounts/grassphealth) (a link to download will also be provided in the terminal).
 
 For iOS, run `expo build:ios --release-channel prod`* and follow the prompts using the AppleID login information. 
 
   - For a standard build to upload to AppHost, choose the `Archive` option when prompted. This will produce an IPA file.
 
-When the build is complete, download the IPA file from [Expo](https://expo.dev/accounts/grassphealth).
+When the build is complete, download the IPA file from [Expo](https://expo.dev/accounts/grassphealth) (a link to download will also be provided in the terminal).
 
 ## Notes
 
