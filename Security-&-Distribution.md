@@ -60,3 +60,22 @@ The Grassp Driver App is distributed through [AppHost](https://appho.st/#/), whi
 After creating a new build, upload the APK and IPA files to generate a single link for both Android and iOS.
 
 The software detects the device's operating system and provides platform-specific instructions for downloading the app.
+
+## Debugging your build
+
+The following is based on [Expo's guide](https://docs.expo.dev/workflow/debugging/#production-errors) to debugging production errors.
+
+Because it is difficult to debug distributed builds, it is recommended to see if you can reproduce the error locally.
+
+***But what if my error is not reproduced in my local environment?***
+
+- One solution is to run the app in 'production mode' locally with the following command: `expo start --no-dev --minify`. 
+  - "--no-dev" tells the server not to be run in development mode, and "--minify" will minify your code the same way it is for production JavaScript bundles
+
+### Strategies for Production App Crashes
+
+One good strategy for debugging a build that keeps crashing is to [access the native device logs](https://docs.expo.dev/workflow/logging/#optional-manually-access-device-logs).
+
+The amount of information from these logs can be overwhelming at first. Clear the logs before opening the app. After the app crashes, search the logs for the term "fatal exception". Stack Overflow is a great resource for understanding how to solve these exceptions.
+
+
